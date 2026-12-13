@@ -13,3 +13,6 @@ only after the order is paid, and the ciphertext cannot be read without it.
 - The integrity of every file is committed in the listing manifest (ciphertext SHA-256 and a Merkle
   root over the encrypted blocks), so a changed file will not match the listing.
 - Files are served directly from this repository over HTTPS; `Range` requests are supported.
+
+**Bought a file and cannot open it?** See [HOW-TO-OPEN.md](HOW-TO-OPEN.md) and the standalone buyer client
+[`avc_im_open.py`](avc_im_open.py) (one file, `pip install cryptography`).
